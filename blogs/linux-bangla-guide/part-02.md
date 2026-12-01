@@ -369,4 +369,4 @@ Zsh
 
 এই পোর্স্টটি খুব সাধারণ অর্থে, লিনাক্সের বেসিক থিওরি, এর পরে আমরা শিখে নেবো শেল নিয়ে কাজ করা।
 
-English Version: [https://web.archive.org/web/20190917/http://tech.palashkantikundu.in/2017/07/the-basics-of-unix.html](https://web.archive.org/web/20190917/http://tech.palashkantikundu.in/2017/07/the-basics-of-unix.html)
+English Version: [https://palashkantikundu.in/content/the-basics-of-unix](https://palashkantikundu.in/content/the-basics-of-unix)

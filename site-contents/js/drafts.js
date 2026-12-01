@@ -66,16 +66,6 @@ var drafts = [
     draft: true
   },
   {
-    id: "linux-bangla-guide-1",
-    title: "ভূমিকা",
-    mdUrl: getCommon("cdn") + "/target/blogs/linux-bangla-guide/part-01.md",
-    publishDate: "May 26, 2017",
-    contentType: "swe",
-    series: "লিনাক্স বাংলা গাইড",
-    seriesOrder: 1,
-    draft: true
-  },
-  {
     id: "linux-bangla-guide-2",
     title: "লিনাক্সের ভিত",
     mdUrl: getCommon("cdn") + "/target/blogs/linux-bangla-guide/part-02.md",
