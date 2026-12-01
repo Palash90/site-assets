@@ -47,13 +47,15 @@ Puzzled and again screwed your box and went back to do something else.
 Now, here is the answer.
 The computer never understands what you want to do. Neither it understands, 'A, B, C, D, E'.
 
-**Then ?
-A computer only understands **0 and **1. Yes, you read it correctly, only **0 and **1. Or in a very simple way, if a switch is turned on or turned off.
-**Then, how am I reading this article ?
-**It is full of alphabets and not *0 & 1. Nowhere it is showing any switch as well.
+__Then ?__
+
+A computer only understands `0` and `1`. Yes, you read it correctly, only `0` and `1`. Or in a very simple way, if a switch is turned on or turned off.
+
+> Then, how am I reading this article? It is full of alphabets and not 0 & 1. Nowhere it is showing any switch as well.
+
 Well, it is true that you are reading this article which is in English but still I'll say that computer does not understand English.
 
-Well, no more confusion, let me tell you how does it do that.
+No more confusion, let me tell you how does it do that.
 
 There are certain applications built for that and those are the production of programmers. These programs are responsible for converting all the 0s and 1s to English and vice versa.
 
@@ -65,22 +67,21 @@ If you look into the diagram, you can understand that there are 3 components inv
 
 Let me go through each of them in detail,
 
-**Application: The interface between the user and the computer. The user provides input to the application and the application takes it forward to the Operating System.
+__Application:__ The interface between the user and the computer. The user provides input to the application and the application takes it forward to the Operating System.
 
-**Operating System: Operating System is nothing but a set of applications that can actually talk to the hardware directly. These applications are particularly known as **kernels which actually deal with the hardware.
+__Operating System:__ Operating System is nothing but a set of applications that can actually talk to the hardware directly. These applications are particularly known as _kernels_ which actually deal with the hardware.
 
-**Hardware: The actual worker. The hardware deals with the instructions Operating System (to be precise, kernels) has given to it.
+__Hardware:__ The actual worker, the physical entity which you see in front of you. The hardware deals with the instructions Operating System (to be precise, _kernels_) has given to it.
 
 The hardware performs the instruction and sends the result back to the Operating System and it correspondingly sends back the output to the application.which actually renders the result for the user.
 
 Well, this is a 10,000 ft view of what goes on in the computer. Actually there are many processes involved in it.
 
-Now, you get a clear picture of how things are dealt in computer world.
+Now that you get a picture of how things are dealt in computer world, let me take the opportunity to answer the question we started with.
 
-Now, let me take the opportunity to answer the question we started with.
+__What is UNIX?__
 
-**What is UNIX ?
-Well, UNIX is an Operating System built in 1970 at Bell Labs research Center by Ken Thompson, Dennis Ritchie and others.
+UNIX is an Operating System built in 1970 at Bell Labs research Center by Ken Thompson, Dennis Ritchie and others.
 
 Actually, from then it has evolved a lot much and many more Operating Systems have been developed which behaves like UNIX. One of them is Linux, written by Linus Torvalds in 1991. Linux is nowadays the ruling OS spread worldwide.
 
@@ -94,20 +95,18 @@ If you are interested, you can go through the following articles.
 
 [Android](https://en.wikipedia.org/wiki/Android_(operating_system))
 
-[Unix](http://www.unix.org/what_is_unix.html)
+[Unix](https://www.unix.org/unix_history.html)
 
 Many operating systems are influenced by UNIX and we have many distributions of Unix available.
 
 You may be wondering, why take the pain to learn about it ?
-Let me clear your thoughts,
 
-An OS by developers for developers
+Let me clear your thoughts with the following points,
 
-Better hardware management
-
-Improved productivity
-
-Gaining the knowledge on OS Model
+- An OS by developers for developers
+- Better hardware management
+- Improved productivity
+- Gaining the knowledge on OS Model
 
 Unix is run mostly on the deployment servers. Almost 99% servers are UNIX
 
@@ -123,7 +122,7 @@ Those were some of the points many people discuss. Now let me tell you my own st
 
 Few years ago, we were working in a very critical memory savvy project and we had to fix all the memory leakage in the application. Our team really did a great job and we fixed all the areas where memory leak can occur. The application was built and deployed. The first deployment failed and the System Administrator blamed us that we did not fix anything and simply put the old code in deployment. We again checked every suspected area and deployed, the same thing happened and the same thing repeated four to five times.
 
-This time we were there with the SA while deploying and we found that he was deploying 10 applications in a single go in the server and it was throwing error of insufficient buffer. We realized that only seeing a memory issue, he blamed our team, not even looking into the root cause of Deployment Failure.
+This time we were there with the System Admin while deploying and we found that he was deploying 10 applications in a single go in the server and it was throwing error of insufficient buffer. We realized that only seeing a memory issue, he blamed our team, not even looking into the root cause of Deployment Failure.
 
 Our team checked the system log line by line and found that it was not our application which was creating problem rather it was the procedure of deployment.
 
@@ -144,17 +143,17 @@ In many cases people want to write some programs dealing with different areas of
 
 So, ideally for this series any Unix/Linux distribution will work fine.
 
-But if you are very new to Unix/Linux, you can start with **Ubuntu 14.04. This OS has a faster response, better GUI, easier set-up and almost Windows Like GUI.
+But if you are very new to Unix/Linux, you can start with __Ubuntu 14.04__. This OS has a faster response, better GUI, easier set-up and almost Windows Like GUI.
 
-In my case, I will work with both **Ubuntu 14.04 and **FreeBSD 10.2. If you are using other distributions, chances are some commands need a small change. Which you can get help from the particular distribution community.
+In my case, I will work with both __Ubuntu 14.04__ and __FreeBSD 10.2__. If you are using other distributions, chances are some commands need a small change. Which you can get help from the particular distribution community.
 
 Now you may want to know how you can use either of these. I will try to provide some suggestions.
 
-**Caution: Instructions below are dangerous to try without proper knowledge and you may loose all your data if done incorrectly. So, if you do not know how to format your PC, don't try these. Instead, ask someone for help.
+> Caution: Instructions below are dangerous to try without proper knowledge and you may loose all your data if done incorrectly. So, if you do not know how to format your PC, don't try these. Instead, ask someone for help.
 
 ## Download and Install
 
-Choose any open source version of Unix/Linux distribution. Here is the link for [top 10 Distribuiton List](http://distrowatch.com/dwres.php?resource=major). Once you are done with the selection, download the distribution and burn the content to a DVD and boot your system with the DVD. As an alternative, if you BIOS supports booting from Pen Drive, you can also make your Pen Drive bootable and boot with it.
+Choose any open source version of Unix/Linux distribution. Here is the link for [top 10 Distribuiton List](http://distrowatch.com/dwres.php?resource=major). Once you are done with the selection, download the distribution and burn the content to a DVD and boot your system with the DVD. As an alternative, if your BIOS supports booting from Pen Drive, you can also make your Pen Drive bootable and boot with it.
 
 Once you are in, you may or may not install it. You can simply try the Distribution and on your choice can install it or simply get out of it without making any change to your system.
 
@@ -179,19 +178,16 @@ Now install the OS inside the VM Box with downloaded image of UNIX/Linux Distrib
 
 Now, that's all about UNIX/Linux.
 
-You can now understand what UNIX is and what is its use.
+- You can now understand what UNIX is and what is its use.
 
-You surely have understood that **Linux is not UNIX.
+- You surely have understood that __Linux is not UNIX__.
 
-You may have got an idea how many devices are **Unixy in nature.
+- You may have got an idea how many devices are __Unixy in nature__.
 
-You also know what are the distributions available of Unix/Linux.
+- You also know what are the distributions available of Unix/Linux.
 
-You may have chosen your distribution.
+- You may have chosen your distribution.
 
-You know how to use Unix/Linux. Another reminder, if you are not aware of system format, please ask for help from your friends or any computer vendor.
-
-May be you are planning for Virtual Box installation of the Unix/Linux Distribution.
+> Another reminder, if you are not aware of system format, please ask for help from your friends or any computer vendor.
 
 Hope that, you enjoyed this article...
-
