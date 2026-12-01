@@ -1,8 +1,4 @@
----
-title: "What and why UNIX ?"
-date: "2017-07-16T12:29:00+05:30"
-recovered_from: "web.archive.org (snapshot 20190917003746)"
----
+# What and why UNIX?
 
 Welcome to the series devoted to the base platform of deployment.
 
@@ -12,7 +8,7 @@ Many of us use different applications for different purposes like surfing the in
 
 You might be wondering how does a car have a relation to an application.
 
-Well, it does. Wherever you see anything tagged with the word 'DIGITAL', application follows you. You may know it or may be the application is abstracted in a way that you cannot understand it. But the truth is that, when you use a digital device you are basically using an application.
+Well, it does. Wherever you see anything tagged with the word 'DIGITAL', application follows you. You may know it or may be the application is abstracted in a way that you cannot understand it. But the truth is, when you use a digital device you are basically using an application.
 
 People play Media Files using Windows Media Player or VLC Media Player, surf internet using Mozilla Firefox or Google Chrome. Many programmer like us use the following commands day by day,
 
@@ -27,9 +23,9 @@ rustc
 
 ```
 
-When asked, how does all these work, many can answer it while most cannot answer.
+When asked, how does all these work, many can answer it while most cannot.
 
-As a programmer, we should have a basic understanding of the system. If you are not a programmer also, you should know this for your own knowledge.
+As a programmer, we should have a basic understanding of the system. Even if you are not a programmer, you should know this for your own knowledge.
 
 So, let's start with the discussion.
 
@@ -156,7 +152,7 @@ Now you may want to know how you can use either of these. I will try to provide 
 
 **Caution: Instructions below are dangerous to try without proper knowledge and you may loose all your data if done incorrectly. So, if you do not know how to format your PC, don't try these. Instead, ask someone for help.
 
-### Download and Install
+## Download and Install
 
 Choose any open source version of Unix/Linux distribution. Here is the link for [top 10 Distribuiton List](http://distrowatch.com/dwres.php?resource=major). Once you are done with the selection, download the distribution and burn the content to a DVD and boot your system with the DVD. As an alternative, if you BIOS supports booting from Pen Drive, you can also make your Pen Drive bootable and boot with it.
 
@@ -199,4 +195,3 @@ May be you are planning for Virtual Box installation of the Unix/Linux Distribut
 
 Hope that, you enjoyed this article...
 
-<div class='
