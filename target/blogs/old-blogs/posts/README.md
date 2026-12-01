@@ -1,10 +1,12 @@
 # Recovered old Blogger posts
 
-28 markdown posts recovered from the defunct blog at `tech.palashkantikundu.in`
-(Blogger account deleted; no XML export exists).
+11 markdown posts remain here after the Unix/Linux series was moved to `../linux/`.
+The original recovery covered 28 posts from the defunct blog at
+`tech.palashkantikundu.in` (Blogger account deleted; no XML export exists).
 
 - **Source:** Wayback Machine snapshots (`web.archive.org`), fetched 2026-11-09
-- **Original era:** Dec 2014 – Mar 2020 (Java, Python, C, Unix/CLI series)
+- **Original era:** Dec 2014 – Mar 2020 (Java, Python, C)
+- **Unix/CLI posts:** collected in `../linux/` (English and Bangla together)
 - **Curated 2026-11-16:** the 2013–15 Java/Big Data era was reduced to two essays
   (`2014-12-programming-is-fun-70.md`, `2014-12-what-is-computer-program.md`) —
   the dated tutorials and config posts were deliberately deleted (recoverable

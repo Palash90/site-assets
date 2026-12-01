@@ -6,7 +6,7 @@ recovered in full from its Atom feed archived by the Wayback Machine (snapshot
 
 - **Source:** `web.archive.org/web/20171203233337/...feeds/posts/default` — the feed
   contained the *complete* blog with full HTML bodies, so no page-by-page crawling
-  needed (unlike the English recovery in `../posts/`)
+  needed (unlike the English recovery in `../../posts/`)
 - **Era:** `bc` series Jul 2016; foundations & command-line series May 2017
 - **Ordering:** files are numbered `01–16` following the guide's pedagogical flow
   (defaults to the feed's archive order; Blogger default slugs like
@@ -17,5 +17,5 @@ recovered in full from its Atom feed archived by the Wayback Machine (snapshot
   `original_url`, `recovered_from`
 - **Terminal sessions** are preserved as fenced code blocks; 33 embedded images
   still point at `*.bp.blogspot.com` and are live
-- **Converter:** `../../posts/` docs apply (`scrape_wayback.py` reused with a
+- **Converter:** See `../../posts/README.md` (`scrape_wayback.py` reused with a
   feed-based driver)

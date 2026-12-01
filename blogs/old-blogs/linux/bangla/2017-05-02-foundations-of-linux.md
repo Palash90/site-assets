@@ -374,4 +374,4 @@ Zsh
 
 এই পোর্স্টটি খুব সাধারণ অর্থে, লিনাক্সের বেসিক থিওরি, এর পরে আমরা শিখে নেবো শেল নিয়ে কাজ করা।
 
-English Version: [https://palashkantikundu.in/content/the-basics-of-unix](https://palashkantikundu.in/content/the-basics-of-unix)
+English Version: [http://unix.palash90.in/2016/02/the-basics-of-unix.html](http://unix.palash90.in/2016/02/the-basics-of-unix.html)
