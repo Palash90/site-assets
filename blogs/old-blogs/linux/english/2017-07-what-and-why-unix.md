@@ -165,7 +165,7 @@ If you are not in the mode of installing the whole system on your PC and remove 
 Same goes here for choosing the distribution and download.
 Now, you need to work with a VM Box. You can use VMWare Player or Oracle VM Virtual Box for this purpose.
 
-<u>**Please do not use these tools for commercial purposes. They are meant to be used personally.
+> Please do not use these tools for commercial purposes. They are meant to be used personally.
 
 Here are links,
 
