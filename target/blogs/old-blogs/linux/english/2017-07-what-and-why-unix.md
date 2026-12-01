@@ -36,7 +36,7 @@ Well the box sitting in front of you known as computer.
 
 May be you have opened your box and have seen that there are some boards embedded into it with lots of pins exposed, some soldered silicon chips(looking more like the memory chip you have in your mobile), some chips are blue, some are green, some yellow and mostly black. You have seen a lot of wires plugged here and there. Something like the following,
 
-![image](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Computer_from_inside_018.jpg/500px-Computer_from_inside_018.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+![image](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/PDP-11-M7270.jpg/960px-PDP-11-M7270.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
 
 ###### __Image Courtesy:__ [Wikipedia](https://en.wikipedia.org/wiki/Computer_hardware)
 
