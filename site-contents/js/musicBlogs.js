@@ -48,6 +48,15 @@ var musicContents = [
         series: "Guitalele Tabs & Melodies",
         seriesOrder: 1
     }, {
+        id: "bandish-bandits-theme",
+        publishDate: "Dec 13, 2026",
+        title: "Bandish Bandits Theme Music",
+        tab:
+            getCommon("cdn") +
+            "/target/blogs/guitalele-tabs/bandish-bandits-theme.txt",
+        series: "Guitalele Tabs & Melodies",
+        seriesOrder: 3
+    }, {
         id: "circle-of-fifths-clock-trick",
         title: "How to Draw the Circle of Fifths From Memory in Seconds (Using a Simple Clock Trick)",
         mdUrl: getCommon("cdn") + "/target/blogs/circle-of-fifths-clock-trick/README.md",

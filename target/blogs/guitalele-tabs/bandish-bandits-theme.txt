@@ -1,0 +1,41 @@
+===========================================================================================
+Score: Bandish Bandits Theme Music
+Time Signature: 4/4
+Instrument: Guitalele
+Capo: 0
+Description: This is the guitalele tab for the instrumental theme of the Bandish Bandits
+===========================================================================================
+
+-h 5f1sq 8f1sq   
+7f1sq 3f1sh.
+3f1se 5f1se 3f1se 5f1se 2f1sht
+
+2f1sh 5f1sq 8f1sq  
+7f1sq 3f1sh.
+3f1se 5f1se 3f1se 5f1se 2f1sh
+2f1se 3f1se 2f1se 3f1se 0f1sh
+
+[0f1s 0f2s 0f3s]wtv2 0f1sq. 0f1se 0f1se 0f1se 0f1se 0f1se
+[0f1s 0f2s 0f3s]wv2 0f1se 3f2se 0f1se 3f2se 0f1se 0f1sq.
+
+[0f1s 0f2s 0f3s]wtv2 0f1sq. 0f1se 0f1se 0f1se 0f1se 0f1se
+[0f1s 0f2s 0f3s]wv2 0f1se 3f2se 0f1se 3f2se 0f1se 0f1sq.
+
+[2f1s 3f2s 2f3s]wtv2 2f1sq. 2f1se 2f1se 2f1se 2f1se 2f1se
+[2f1s 3f2s 2f3s]wv2 2f1se 0f1se 2f1se 0f1se 2f1se 2f1sq.
+
+[2f1s 3f2s 2f3s]wtv2 2f1sq. 2f1se 2f1se 2f1se 2f1se 2f1se
+[2f1s 3f2s 2f3s]wv2 2f1se 0f1se 2f1se 0f1se 2f1se 2f1sq.
+
+[0f1s 0f2s 0f3s]wtv2 0f1sq. 0f1se 0f1se 0f1se 0f1se 0f1se
+[0f1s 0f2s 0f3s]wv2 0f1se 3f2se 0f1se 3f2se 0f1se 0f1sq.t
+
+
+0f1sq 5f1sq 8f1sq  7f1sq 
+ 3f1sw
+3f1se 5f1se 3f1se 5f1se 2f1sht
+
+2f1sh 5f1sq 8f1sq  
+7f1sq 3f1sh.
+3f1se 5f1se 3f1se 5f1se 2f1sh
+2f1se 3f1se 2f1se 3f1se 0f1sh
