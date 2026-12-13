@@ -50,7 +50,10 @@ var musicContents = [
     }, {
         id: "bandish-bandits-theme",
         publishDate: "Dec 13, 2026",
-        title: "Bandish Bandits Theme Music",
+        title: "Bandish Bandits Theme - Opening Phrase",
+        mdUrl:
+            getCommon("cdn") +
+            "/target/blogs/guitalele-tabs/bandish-bandits-theme/README.md",
         tab:
             getCommon("cdn") +
             "/target/blogs/guitalele-tabs/bandish-bandits-theme.txt",
