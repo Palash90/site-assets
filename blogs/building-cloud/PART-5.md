@@ -1,5 +1,7 @@
 # Handling Traffic using GCP
 
+_In this post we split the setup into two parts: first, enabling the dual-stack (IPv4/IPv6) serving, and second, configuring split-horizon DNS to route traffic accordingly._
+
 In the last post of this series, I have shown how I hosted a simple HTML page through my Blr Pi. In this post, I will show you how I hosted another simple HTML Page in GCP and how I set up the Hearbeat Servers for GCP to decide where to route the traffic.
 
 ## Hosting a Simple HTML Page using NGINX
