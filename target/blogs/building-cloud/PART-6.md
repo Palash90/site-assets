@@ -183,7 +183,7 @@ There is a tradeoff here. With a public secondary DNS, some clients may occasion
 
 ## Step 8: Renew DHCP on `bwn-pi`
 
-I had no other Burdwan LAN device available to test from. The only machine I could use was `bwn-pi` itself, connected over WireGuard.
+I had no other Burdwan LAN device available to test from. The only machine I could use was `bwn-pi` itself (accessed over WireGuard).
 
 Before renewing, I checked which service managed Wi-Fi:
 
@@ -271,7 +271,7 @@ total 12
 -rw------- 1 root root  241 Dec 16 00:26 privkey.pem
 ```
 
-> Note: like GCP in PART-5, this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
+> Note: like GCP in last security setup [post](https://palashkantikundu.in/content/security-setup), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
 
 Next I added an NGINX site config for `home.palashkantikundu.in`:
 
