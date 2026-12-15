@@ -132,13 +132,13 @@ After reading more on this, I found that for https to work, the server must firs
 
 Now the question changes to, "how to acquire such a card?". The answer is "by proving to the issuer that the Pi controls the domain".
 
-Which raises the next question, "how to prove control?". Again the answer is simple, "by validating with a one-time secret."
+Which raises the next question, "how to prove control?". Again the answer is simple, "by validating with a one-time token."
 
-How does the issuer check for it? It asks me to place a one-time secret somewhere only the domain's controller can reach, and then looks for it from the outside. I will let a tool handle this for me.
+How does the issuer check for it? It asks me to place a one-time token somewhere only the domain's controller can reach, and then looks for it from the outside. I will let a tool handle this for me.
 
 ## Acquiring the ID Card and Presenting it to Authority
 
-First step is to install the tool to generate aforementioned 'secret', validate it with an issuance authority (`Let's Encrypt`) and get everything up and running:
+First step is to install the tool to generate aforementioned 'token', validate it with an certificate authority (`Let's Encrypt`) and get everything up and running:
 
 ```shell
 $ sudo apt install -y certbot python3-certbot-nginx

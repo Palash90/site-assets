@@ -10,7 +10,7 @@ This needed split-horizon DNS.
 
 ## The Constraint
 
-The Burdwan router is a TP-Link Archer C6 for home use, which does not come with a DNS server out of the box. It can handle basic DHCP/DNS settings, but it does not provide real split-horizon DNS (different answers for the same domain based on network context). There are options to do so with `OpenWrt`, but I did not want to mess up with the router.
+The Burdwan router is a TP-Link Archer C6 for home use, which does not support custom DNS records out of the box. It can handle basic DHCP/DNS settings, but it does not provide real split-horizon DNS (different answers for the same domain based on network context). There are options to do so with `OpenWrt`, but I did not want to mess up with the router.
 
 So, I chose a simpler path; to run DNS on `bwn-pi` and make Burdwan LAN clients use it.
 
