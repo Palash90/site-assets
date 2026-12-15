@@ -273,7 +273,7 @@ total 12
 -rw------- 1 root root  241 Dec 16 00:26 privkey.pem
 ```
 
-> Note: like GCP in the [previous post](https://palashkantikundu.in/content/routing-traffic-via-gcp), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
+> Note: like GCP in the [previous post](https://palashkantikundu.in/content/responing-with-gcp), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
 
 Next I added an NGINX site config for `home.palashkantikundu.in`:
 
