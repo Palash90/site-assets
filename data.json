@@ -72,7 +72,7 @@
       {
         "id": "building-a-private-cloud",
         "title": "Building a Private Cloud: WireGuard, Docker Desktop, and the Silent Linux Kernel Drops",
-        "mdUrl": "https://palash90.github.io/site-assets/target/blogs/private-cloud/part-1.md",
+        "mdUrl": "https://palash90.github.io/site-assets/target/blogs/building-cloud/part-0.md",
         "publishDate": "Jul 17, 2026",
         "series": "Hosting a Private Cloud",
         "contentType": "swe",

@@ -184,7 +184,7 @@ var sweContents = [
   }, {
     id: "building-a-private-cloud",
     title: "Building a Private Cloud: WireGuard, Docker Desktop, and the Silent Linux Kernel Drops",
-    mdUrl: getCommon("cdn") + "/target/blogs/private-cloud/part-1.md",
+    mdUrl: getCommon("cdn") + "/target/blogs/building-cloud/part-0.md",
     publishDate: "Jul 17, 2026",
     series: "Hosting a Private Cloud",
     contentType: "swe",
