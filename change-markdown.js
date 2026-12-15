@@ -41,6 +41,7 @@ const variableMap = {
   "local-cloud-part-2-circuit": commonPath + "/building-cloud/circuit.png",
   "local-cloud-part-2-circuit-pi": commonPath + "/building-cloud/IMG20261010135822.jpg",
   "local-cloud-part-3-network-topology": commonPath + "/building-cloud/part3-topology.png",
+  "local-cloud-part-6-split-horizon": commonPath + "/building-cloud/split_horizon.png",
   "linux-bangla-guide-p01-tux": commonPath + "linux-bangla-guide/p01-tux.png",
   "linux-bangla-guide-p03-walnut2-700x525": commonPath + "linux-bangla-guide/p03-walnut2-700x525.jpg",
   "linux-bangla-guide-p03-kd14": commonPath + "linux-bangla-guide/p03-kd14.jpg",
