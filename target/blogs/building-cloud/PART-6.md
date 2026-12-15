@@ -44,7 +44,7 @@ The DNS override would point to `192.168.0.108`. Because that address came from 
 I took the `wlan0` MAC address from the Pi and added a DHCP reservation on the Burdwan router:
 
 - **Device Name:** `bwn-pi`
-- **MAC Address:** `98-FE-54-47-BC-B1`
+- **MAC Address:** `XX-XX-XX-XX-XX-XX`
 - **Reserved IP Address:** `192.168.0.108`
 
 This made the target IP stable.
@@ -191,7 +191,7 @@ $ ps aux | grep -E 'dhcpcd|NetworkManager|dhclient|systemd-networkd' | grep -v g
 root       13447  0.0  1.0 342092 19944 ?        Ssl  Dec15   0:01 /usr/sbin/NetworkManager --no-daemon
 $ nmcli dev status 2>/dev/null || true
 DEVICE         TYPE       STATE                   CONNECTION  
-wlan0          wifi       connected               PALASH-WIFI 
+wlan0          wifi       connected               <wifi-ssid>
 lo             loopback   connected (externally)  lo          
 wg0            wireguard  connected (externally)  wg0         
 p2p-dev-wlan0  wifi-p2p   disconnected            --          
@@ -204,7 +204,7 @@ I reactivated the connection:
 
 ```shell
 # On bwn-pi — renew/apply the connection
-$ sudo nmcli con up id "PALASH-WIFI"
+$ sudo nmcli con up id "<wifi-ssid>"
 Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/4)
 ```
 
