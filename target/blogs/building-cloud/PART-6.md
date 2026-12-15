@@ -1,16 +1,18 @@
 # Local Split-Horizon DNS on the Burdwan Network
 
-_In this post I set up a small DNS override on `bwn-pi` so the Burdwan LAN can resolve `home.palashkantikundu.in` to the local Pi, while keeping the public AAAA record intact._
+_In this post I will set up a small DNS override on `bwn-pi` so the Burdwan LAN can resolve `home.palashkantikundu.in` to the local Pi, while keeping the public AAAA record intact._
 
-After PART-5, the public side was in place: IPv6 (AAAA) went to BLR Pi and IPv4 (A) went to GCP. But inside the Burdwan network I had a different problem. I wanted `home.palashkantikundu.in` to resolve to the local Pi (`bwn-pi`) for devices on that LAN, without changing the public DNS behavior.
+After setting up GCP, the public side was in place: IPv6 (AAAA) went to BLR Pi and IPv4 (A) went to GCP.
+
+However, when I am in Burdwan Network (where IPv6 is not available), the IPv4 traffic routes through GCP VM, which would cause network EGRESS. I wanted `home.palashkantikundu.in` to resolve to the local Pi (`bwn-pi`) for devices on that LAN, without changing the public DNS behavior.
 
 This needed split-horizon DNS.
 
 ## The Constraint
 
-The Burdwan router is a TP-Link Archer C6 on stock firmware. It can handle basic DHCP/DNS settings, but it does not provide real split-horizon DNS (different answers for the same domain based on network context). OpenWrt would make this possible on the router, but I did not want to flash the router right now.
+The Burdwan router is a TP-Link Archer C6 for home use, which does not come with a DNS server out of the box. It can handle basic DHCP/DNS settings, but it does not provide real split-horizon DNS (different answers for the same domain based on network context). There are options to do so with `OpenWrt`, but I did not want to mess up with the router.
 
-The simpler path was to run DNS on `bwn-pi` and make Burdwan LAN clients use it.
+So, I chose a simpler path; to run DNS on `bwn-pi` and make Burdwan LAN clients use it.
 
 ## Step 1: Check the Current State on `bwn-pi`
 
@@ -39,7 +41,7 @@ So `bwn-pi` was on `192.168.0.108`, the router/gateway was `192.168.0.1`, and no
 
 ## Step 2: Reserve the Pi's LAN IP
 
-The DNS override would point to `192.168.0.108`. Because that address came from DHCP, I reserved it on the router first.
+The DNS override should point to `192.168.0.108`. However, with DHCP that address might get changed, so I reserved it on the router first.
 
 I took the `wlan0` MAC address from the Pi and added a DHCP reservation on the Burdwan router:
 
@@ -375,7 +377,9 @@ $ curl -sS -H 'Host: home.palashkantikundu.in' http://127.0.0.1/
 
 The same pattern can be used on `blr-pi` and GCP with different labels/colors. When NGINX sits in front of Nextcloud or another web app later, the same `sub_filter` idea can mark which endpoint served the response (for proxied apps, `proxy_set_header Accept-Encoding "";` may also be needed so NGINX can modify the HTML).
 
-![Split Horizon Test](https://palash90.github.io/site-assets/blogs//building-cloud/split_horizon.png "Split Horizon Test")
+And following is the finl result with two browsers connecting from two networks (using SOCKS proxy):
+
+![Split Horizon Test](https://palash90.github.io/site-assets/blogs/building-cloud/split_horizon.png "Split Horizon Test")
 
 ## Notes
 
