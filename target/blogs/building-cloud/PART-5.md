@@ -1,8 +1,8 @@
 # Handling Traffic using GCP
 
-_In this post we split the setup into two parts: first, enabling the dual-stack (IPv4/IPv6) serving, and second, configuring split-horizon DNS to route traffic accordingly._
+_In this post I host a second test page on GCP, give it HTTPS, and open the firewall so IPv4 reaches GCP while IPv6 reaches the BLR Pi._
 
-In the last post of this series, I have shown how I hosted a simple HTML page through my Blr Pi. In this post, I will show you how I hosted another simple HTML Page in GCP and how I set up the Hearbeat Servers for GCP to decide where to route the traffic.
+In the earlier posts, I hosted a simple page on the BLR Pi and secured it. In this post, I host another simple page on GCP and enable HTTPS on it, completing the dual-stack split.
 
 ## Hosting a Simple HTML Page using NGINX
 
@@ -98,7 +98,7 @@ As I mentioned in my last post that I enabled front door access to my BLR Pi wit
 
 > CAUTION: This section explores certificates. Take extra care with this section if you are following the commands.
 >
-> Never paste a private key into a chat, gist, or issue — copy it directly from source machine to destination machine.
+> Never paste a private key into a chat, gist, or issue. Paste it only into a terminal session on the destination machine.
 
 First make a directory in GCP to store the certificate:
 
@@ -225,3 +225,5 @@ $ curl https://home.palashkantikundu.in
 $ curl -4 https://home.palashkantikundu.in
 <h1>GCP</h1>
 ```
+
+Continuing the PART-4 analogy: the gate was already in place. This step added a public gatehouse on the IPv4 road (GCP), while IPv6 kept the direct road to `blr-pi`. Same house name, different roads depending on where the visitor came from.

@@ -1,10 +1,12 @@
 # Split-Horizon DNS on a Home LAN to Avoid Cloud Egress
 
-_In this post I will set up a small DNS override on `bwn-pi` so the Burdwan LAN can resolve `home.palashkantikundu.in` to the local Pi, while keeping the public AAAA record intact._
+_In this post I set up a small DNS override on `bwn-pi` so the Burdwan LAN can resolve `home.palashkantikundu.in` to the local Pi, while keeping the public AAAA record intact._
 
 After setting up GCP, the public side was in place: IPv6 (AAAA) went to BLR Pi and IPv4 (A) went to GCP.
 
 However, when I am in Burdwan Network (where IPv6 is not available), the IPv4 traffic routes through GCP VM, which would cause network EGRESS. I wanted `home.palashkantikundu.in` to resolve to the local Pi (`bwn-pi`) for devices on that LAN, without changing the public DNS behavior.
+
+Continuing the PART-4 analogy: this was the local shortcut. People already inside the Burdwan network get directions to the local door (`bwn-pi`) instead of going out to the public road.
 
 This needed split-horizon DNS.
 
@@ -129,7 +131,7 @@ address=/home.palashkantikundu.in/192.168.0.108
 EOF
 ```
 
-The important detail is `address=/home.palashkantikundu.in/192.168.0.108`. It gives the local A record for Burdwan. I intentionally did **not** block AAAA, because the public IPv6 path is still part of the design.
+The important detail is `address=/home.palashkantikundu.in/192.168.0.108`. It gives the local A record for Burdwan. This rule also matches subdomains of `home.palashkantikundu.in`. I intentionally did **not** block AAAA, because the public IPv6 path is still part of the design.
 
 ## Step 6: Validate and Test Locally
 
@@ -271,7 +273,7 @@ total 12
 -rw------- 1 root root  241 Dec 16 00:26 privkey.pem
 ```
 
-> Note: like GCP in last security setup [post](https://palashkantikundu.in/content/routing-traffic-via-gcp), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
+> Note: like GCP in the [previous post](https://palashkantikundu.in/content/routing-traffic-via-gcp), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
 
 Next I added an NGINX site config for `home.palashkantikundu.in`:
 
