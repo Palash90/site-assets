@@ -320,6 +320,14 @@ $ curl -sS http://home.palashkantikundu.in
 
 At this point, all three endpoints (`blr-pi`, GCP, and `bwn-pi`) could serve the same domain name with the same certificate.
 
+From an external client, the public IPv4 path still reached GCP:
+
+```shell
+# On the laptop — IPv4 goes to GCP
+$ curl -4 https://home.palashkantikundu.in
+<h1>GCP</h1>
+```
+
 ## Step 11: Add a Small Environment Badge
 
 Because the same domain can be served by different endpoints, I wanted a small visual marker so I can tell which endpoint responded. NGINX can inject this with `sub_filter` without changing the backend app.
