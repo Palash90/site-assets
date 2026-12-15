@@ -2,6 +2,26 @@
   "contents": {
     "swe": [
       {
+        "id": "split-horizon-dns",
+        "title": "Split-Horizon DNS on a Home LAN to Avoid Cloud Egress",
+        "mdUrl": "https://palash90.github.io/site-assets/target/blogs/building-cloud/PART-6.md",
+        "publishDate": "Jan 07, 2027",
+        "contentType": "swe",
+        "series": "Hosting a Private Cloud",
+        "seriesOrder": 7,
+        "sortBy": "2027-01-07T10:30:00.000Z"
+      },
+      {
+        "id": "routing-traffic-via-gcp",
+        "title": "Handling Traffic using GCP",
+        "mdUrl": "https://palash90.github.io/site-assets/target/blogs/building-cloud/PART-5.md",
+        "publishDate": "Dec 16, 2026",
+        "contentType": "swe",
+        "series": "Hosting a Private Cloud",
+        "seriesOrder": 6,
+        "sortBy": "2026-12-16T10:30:00.000Z"
+      },
+      {
         "id": "security-setup",
         "title": "Building the Basic Security Layer to Minimize the Risk",
         "mdUrl": "https://palash90.github.io/site-assets/target/blogs/building-cloud/PART-4.md",

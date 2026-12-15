@@ -1,4 +1,4 @@
-# Local Split-Horizon DNS on the Burdwan Network
+# Split-Horizon DNS on a Home LAN to Avoid Cloud Egress
 
 _In this post I will set up a small DNS override on `bwn-pi` so the Burdwan LAN can resolve `home.palashkantikundu.in` to the local Pi, while keeping the public AAAA record intact._
 
@@ -271,7 +271,7 @@ total 12
 -rw------- 1 root root  241 Dec 16 00:26 privkey.pem
 ```
 
-> Note: like GCP in last security setup [post](https://palashkantikundu.in/content/security-setup), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
+> Note: like GCP in last security setup [post](https://palashkantikundu.in/content/routing-traffic-via-gcp), this certificate is copied manually. `bwn-pi` will not renew it automatically — only the `blr-pi` copy renews.
 
 Next I added an NGINX site config for `home.palashkantikundu.in`:
 

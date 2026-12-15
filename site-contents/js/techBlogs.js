@@ -196,7 +196,7 @@ var sweContents = [
     mdUrl: getCommon("cdn") + "/target/blogs/local-ai/README.md",
     publishDate: "Aug 01, 2026",
     contentType: "swe"
-  },{
+  }, {
     id: "hosting-cloud-1",
     title: "My ₹12,000 Mistake: A Lesson in Thermal Failure and Data Backups",
     mdUrl: getCommon("cdn") + "/target/blogs/building-cloud/PART-1.md",
@@ -204,7 +204,7 @@ var sweContents = [
     contentType: "swe",
     series: "Hosting a Private Cloud",
     seriesOrder: 2
-  },{
+  }, {
     id: "hosting-cloud-2",
     title: "The Journey Begins: Surviving a Power Cut (No, its not only UPS but something else)",
     mdUrl: getCommon("cdn") + "/target/blogs/building-cloud/PART-2.md",
@@ -230,6 +230,22 @@ var sweContents = [
     contentType: "swe",
     series: "Hosting a Private Cloud",
     seriesOrder: 5
+  }, {
+    id: "routing-traffic-via-gcp",
+    title: "Handling Traffic using GCP",
+    mdUrl: getCommon("cdn") + "/target/blogs/building-cloud/PART-5.md",
+    publishDate: "Dec 16, 2026",
+    contentType: "swe",
+    series: "Hosting a Private Cloud",
+    seriesOrder: 6
+  }, {
+    id: "split-horizon-dns",
+    title: "Split-Horizon DNS on a Home LAN to Avoid Cloud Egress",
+    mdUrl: getCommon("cdn") + "/target/blogs/building-cloud/PART-6.md",
+    publishDate: "Jan 07, 2027",
+    contentType: "swe",
+    series: "Hosting a Private Cloud",
+    seriesOrder: 7
   }, {
     id: "programming-is-fun",
     title: "Programming is fun...",
