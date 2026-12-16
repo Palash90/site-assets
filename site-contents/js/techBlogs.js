@@ -231,7 +231,7 @@ var sweContents = [
     series: "Hosting a Private Cloud",
     seriesOrder: 5
   }, {
-    id: "responing-with-gcp",
+    id: "responding-with-gcp",
     title: "Handling Traffic using GCP",
     mdUrl: getCommon("cdn") + "/target/blogs/building-cloud/PART-5.md",
     publishDate: "Dec 16, 2026",
