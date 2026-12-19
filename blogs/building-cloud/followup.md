@@ -48,6 +48,35 @@ Things to keep an eye on after the initial setup.
   - [ ] If automatic renewal ever becomes required, migrate to a ACME-friendly DNS provider or a certificate vendor that supports scheduled renewal.
   - [ ] Record the manual copy procedure in this file so a future operator can repeat it if needed.
 
+## Front-Door Failure Witness (GCP Down, No IPv6 Path)
+
+- **Risk:** If GCP is down *and* the phone has no usable IPv6 path (carrier/Wi-Fi without IPv6, or the stale router-prefix case above), all remote access fails silently: the Immich app stalls its sync, the domain won't load. No data is lost — uploads resume when a path returns — but nothing proactively says so. The same blindness applies if `blr-pi`'s own internet or power dies: the inside-out view disappears with it.
+- **Guiding rule:** the notification path must not share the failure domain of what it monitors. Anything alerted via GCP, the WireGuard mesh, or the IPv6-only home path goes blind exactly when it is needed.
+- **Alert mechanism (two independent witnesses):**
+  1. **Outside-in:** a free external uptime monitor (UptimeRobot / healthchecks.io / Betha) checks `https://home.palashkantikundu.in` from the public internet and pushes to the phone. Two checks: one that exercises the IPv4 path (A record → GCP) and one for the IPv6 path (AAAA → `blr-pi`). Caveat: many shared monitors resolve over IPv4 by default — verify the IPv6 check actually traverses IPv6 (e.g. Betha, or a probe from an IPv6-capable vantage point).
+  2. **Inside-out:** `blr-pi` detects "hub not answering" locally and alerts through an external channel (Telegram Bot API, email, or ntfy.sh). The Pi already has an independent outbound path — the DDNS service calls GoDaddy directly (PART-3). Skeleton:
+
+     ```shell
+     #!/shell
+     # Alert if the GCP hub's last WireGuard handshake goes stale
+     peer_gcp="10.66.66.1"
+     stale_after=90   # seconds; well above a normal keepalive interval
+     last=$(wg show wg0 latest-handshakes | awk -v p="$peer_gcp" '$1 ~ p {print $2}')
+     now=$(date +%s)
+     if [ -z "$last" ] || [ $((now - last)) -gt "$stale_after" ]; then
+       curl -s -d "blr-pi: WG hub stale (last handshake ${last:-never}s ago)" \
+         "ntfy.sh/$NTFY_TOPIC"
+     fi
+     ```
+
+     This dovetails with PART-7: once heartbeats exist, the same detection becomes "no ACK from the hub" semantics.
+- **Action items:**
+  - [ ] Set up the external uptime monitor with push to the phone — target: before vacation, alongside the Immich go-live
+  - [ ] Add both path checks (IPv4 → GCP, IPv6 → `blr-pi`); confirm the IPv6 check really uses IPv6
+  - [ ] Implement the hub-stale detector on `blr-pi` as a systemd timer (or fold it into the PART-7 heartbeat)
+  - [ ] Test both alerts end-to-end: stop nginx on GCP (or drop the `allow-https-gcp` firewall rule) → confirm the push arrives; temporarily block the router's IPv6 allow rule → confirm the IPv6 check fails over
+  - [ ] Keep alert topics/credentials out of the repo (env-file substitution, same as the DDNS keys)
+
 ---
 
-*Both of these checks keep the infrastructure robust without exposing any new public‑facing services. They are pure alert/watchtower duties.*
+*These checks keep the infrastructure robust without exposing any new public‑facing services. They are pure alert/watchtower duties.*
